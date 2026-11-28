@@ -7,7 +7,7 @@ class parent
     public:
     void input()
     {
-        cout<<"enter 2 numbers: ";
+        cout<<"Enter 2 numbers: ";
         cin>>a>>b;
     }
 };
