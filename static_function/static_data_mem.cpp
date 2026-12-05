@@ -1,3 +1,4 @@
+//Problem: Employee Management System
 #include<iostream>
 using namespace std;
 class Employee
@@ -25,10 +26,13 @@ int main()
     Employee e1(1,"ram");
     Employee e2(2,"shyam");
     Employee e3(3,"mohan");
+    Employee e4(4,"sohan");
+
     e1.displayDetails();
     e2.displayDetails();
     e3.displayDetails();
-   cout<<"Total employees="<< Employee :: totalEmployees;
+    e4.displayDetails();
+   cout<<"Total employees="<< Employee :: totalEmployees<<endl;
    return 0;
 
 }
