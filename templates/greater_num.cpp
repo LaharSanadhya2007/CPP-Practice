@@ -1,15 +1,15 @@
 #include<iostream>
 using namespace std;
 template <class T>
-T greater_num(T a,T b)
+T greater_num(T a,T c)
 {
-    if(a>b)
+    if(a>c)
     {
         return a;
     }
     else
     {
-        return b;
+        return c;
     }
 }
 int main()
