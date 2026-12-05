@@ -1,0 +1,4 @@
+name:Rahul
+year:2nd
+roll no:102
+marks=90
