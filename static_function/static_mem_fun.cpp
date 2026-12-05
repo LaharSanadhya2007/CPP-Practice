@@ -13,11 +13,11 @@ class Bank
     }
     void static displayTotalAccounts()
     {
-        cout<<"Total banks="<<totalAccounts<<endl;
+        cout<<"Total banks ="<<totalAccounts<<endl;
     }
     void displayBankName()
     {
-        cout<<"Bank Name="<<bankName<<endl;
+        cout<<"Bank Name= "<<bankName<<endl;
         
     }
     
