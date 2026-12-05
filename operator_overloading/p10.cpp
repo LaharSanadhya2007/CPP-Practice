@@ -17,7 +17,7 @@ class first
 void operator +(first x,first y)
 {
     int a =x.a+y.a;
-    cout<<"sum="<<a<<endl;
+    cout<<"sum is ="<<a<<endl;
 }
 int main()
 {
