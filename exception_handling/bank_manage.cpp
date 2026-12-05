@@ -18,7 +18,7 @@ class BankAccount
         else
         {
             balance=balance-amount;
-            cout<<"withdrawal succssfull!"<<endl;
+            cout<<"withdrawal succssfully done!"<<endl;
             cout<<"remaining amount: "<<balance<<endl;
         }
     }
