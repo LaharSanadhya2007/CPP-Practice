@@ -3,3 +3,5 @@ year:2nd
 roll no:102
 marks=90
 marks=80
+marks=80
+branch=CSE(AI)
