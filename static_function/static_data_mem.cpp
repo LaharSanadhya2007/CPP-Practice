@@ -32,7 +32,7 @@ int main()
     e2.displayDetails();
     e3.displayDetails();
     e4.displayDetails();
-   cout<<"Total employees="<< Employee :: totalEmployees<<endl;
+   cout<<"Total employees are="<< Employee :: totalEmployees<<endl;
    return 0;
 
 }
