@@ -24,7 +24,7 @@ int main()
 
     ifstream e("Even.txt");
     ifstream o("Odd.txt");
-    cout<<"Even numbers= ";
+    cout<<"Even numbers = ";
     while(e>>n)
     {
         cout<<n<<" ";
