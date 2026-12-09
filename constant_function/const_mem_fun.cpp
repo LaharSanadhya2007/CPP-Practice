@@ -8,7 +8,7 @@ class BankAccount
     float balance;
     int deposited;
     public:
-    BankAccount(): accountNum(12345678),accountHolder("RAM"),balance(10000)
+    BankAccount(): accountNum(1234567),accountHolder("RAM"),balance(10000)
     {
     }
     void displayBalance() const
