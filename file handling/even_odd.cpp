@@ -24,12 +24,12 @@ int main()
 
     ifstream e("Even.txt");
     ifstream o("Odd.txt");
-    cout<<"Even numbers = ";
+    cout<<"Even numbers are= ";
     while(e>>n)
     {
         cout<<n<<" ";
     }
-    cout<<"Odd numbers= ";
+    cout<<"Odd numbers are= ";
     while(o>>n)
     {
         cout<<n<<" ";
