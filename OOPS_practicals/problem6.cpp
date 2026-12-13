@@ -1,4 +1,4 @@
-//recoords of 100 employees using an array of 100 objects
+//records of 100 employees using an array of 100 objects
 #include<iostream>
 using namespace std;
 class employee{
