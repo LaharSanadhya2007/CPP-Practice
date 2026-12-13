@@ -33,7 +33,7 @@ class employee{
 int main()
 {
     int i,n;
-    cout<<"enter number of employees: ";
+    cout<<"enter number of employees : ";
     cin>>n;
     employee *e= new employee [n];
     for(i=0;i<n;i++)
