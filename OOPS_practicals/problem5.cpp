@@ -5,7 +5,7 @@ int main()
 {
     int n,i;
     int *a;
-    cout<<"enter number of elements: ";
+    cout<<"enter number of elements : ";
     cin>>n;
     a=(int *) new int [n];
     cout<<"enter the elements: ";
