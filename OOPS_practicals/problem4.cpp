@@ -11,7 +11,7 @@ class test
     void add(int a, int b)
     {
         c=a+b;
-        cout<<"int sum= "<<c<<endl;
+        cout<<"integer sum= "<<c<<endl;
     }
     void add (float a ,float b)
     {
