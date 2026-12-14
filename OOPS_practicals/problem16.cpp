@@ -17,23 +17,22 @@ class calculator
         cout<<"ADDITION= "<<num1+num2<<endl;
         cout<<"SUBTACTION= "<<num1-num2<<endl;
         cout<<"MULTIPLICATION= "<<num1*num2<<endl;
-        cout<<"MODULAS= "<<num1%num2<<endl;
         if(num2==0)
         {
             cout<<"error occured."<<endl;
         }
         else{
-        cout<<"DIVISION= "<<num1+num2<<endl;
+        cout<<"DIVISION= "<<num1/num2<<endl;
         }
     }
 };
 int main()
 {
     cout<<"integer calculations."<<endl;
-    calculator <int> int calc(10,5);
-    int calc.show();
+    calculator <int> calc1(10,5);
+    calc1.show();
     cout<<"float calculations."<<endl;
-    calculator <float> float calc(10.444f,5.345f);
-    float calc.show();
+    calculator <float>calc2(10.444f,5.345f);
+    calc2.show();
     return 0;
 }
