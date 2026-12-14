@@ -1,30 +1,28 @@
 //read and write in file
-#include<iostream
-#include<fstream>
+#include <iostream>
+#include <fstream>
 using namespace std;
 int main()
 {
     string line;
-    ofstream fout("sample.txt",ios::out);
-    if(!"fout")
+    ofstream fout("dest.txt",ios::out);
+    cout<<"enter content(write exit when to stop.)";
+    while(true)
     {
-        fout<<"error";
-    }
-    fout<<"enter what u want to write.";
-    while(getline(fin,line))
-    {
-        if(line=="END")
+        getline(cin,line);
+        if(line=="exit")
         {
             break;
         }
         fout<<line<<endl;
     }
     fout.close();
-    ifstream fin("sample.txt",ios::in)
-    
-        while(getline(fin,line))
-        {
-            fout<<line<<endl;
-        }
-        fin.close();
+    ifstream fin("dest.txt",ios::in);
+    cout<<"content is:"<<endl;
+    while(getline(fin,line))
+    {
+        cout<<line<<endl;
+    }
+    fin.close();
+
 }
