@@ -29,9 +29,9 @@ int main()
     cout<<"original value: ";
     a.show();
     ++a;
-    cout<<"increment: ";
+    cout<<"after increment value is: ";
     a.show();
     --a;
-    cout<<"decrement: ";
+    cout<<"after decrement value is: ";
     a.show();
 }
