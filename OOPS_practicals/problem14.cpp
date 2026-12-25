@@ -26,7 +26,7 @@ void operator --(arithmetic &y)
 int main()
 {
     arithmetic a(10);
-    cout<<"original value: ";
+    cout<<"original value : ";
     a.show();
     ++a;
     cout<<"after increment value is: ";
